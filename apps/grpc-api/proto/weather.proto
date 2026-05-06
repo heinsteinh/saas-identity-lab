@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+package weather;
+
+service WeatherService {
+  rpc GetCurrentWeather (WeatherRequest) returns (WeatherResponse);
+}
+
+message WeatherRequest {
+  string city = 1;
+}
+
+message WeatherResponse {
+  string city = 1;
+  double temperatureCelsius = 2;
+  string condition = 3;
+  string tenantId = 4;
+}

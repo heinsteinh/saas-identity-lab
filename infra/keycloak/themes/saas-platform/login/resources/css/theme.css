@@ -1,0 +1,146 @@
+:root {
+  --slate-950: #020617;
+  --slate-900: #0f172a;
+  --slate-800: #1e293b;
+  --slate-700: #334155;
+  --slate-500: #64748b;
+  --slate-400: #94a3b8;
+  --slate-300: #cbd5e1;
+  --slate-100: #f1f5f9;
+  --blue-700: #1d4ed8;
+  --blue-600: #2563eb;
+  --blue-500: #3b82f6;
+  --blue-400: #60a5fa;
+  --red-300: #fca5a5;
+  --red-700: #b91c1c;
+}
+
+html,
+body,
+.login-pf,
+.login-pf-page,
+.kcBodyClass {
+  background: var(--slate-950) !important;
+  background-image: none !important;
+  color: var(--slate-100);
+  font-family: system-ui, "Segoe UI", Roboto, sans-serif;
+}
+
+.login-pf-page .login-pf-header {
+  color: var(--slate-100);
+}
+
+#kc-header,
+#kc-header-wrapper {
+  color: var(--slate-100) !important;
+  text-transform: none;
+  letter-spacing: 0;
+  font-weight: 700;
+  font-size: 1.5rem;
+}
+
+#kc-page-title {
+  color: var(--slate-100) !important;
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+}
+
+.card-pf,
+.login-pf-page .card-pf,
+.pf-c-login__main,
+[class*="pf-c-login__main"],
+[class*="pf-v5-c-login__main"],
+.pf-c-card,
+[class*="pf-c-card"] {
+  background: var(--slate-900) !important;
+  border: 1px solid var(--slate-800) !important;
+  border-radius: 16px !important;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.45) !important;
+  color: var(--slate-100) !important;
+}
+
+label,
+.control-label,
+.pf-c-form__label,
+[class*="pf-c-form__label"] {
+  color: var(--slate-400) !important;
+  font-weight: 500;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+.form-control,
+.pf-c-form-control,
+[class*="pf-c-form-control"] {
+  background: var(--slate-800) !important;
+  border: 1px solid var(--slate-700) !important;
+  color: var(--slate-100) !important;
+  border-radius: 8px !important;
+  box-shadow: none !important;
+}
+
+input::placeholder {
+  color: var(--slate-500) !important;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus,
+.form-control:focus,
+.pf-c-form-control:focus,
+[class*="pf-c-form-control"]:focus {
+  border-color: var(--blue-500) !important;
+  outline: 2px solid rgba(59, 130, 246, 0.35) !important;
+  outline-offset: 0 !important;
+}
+
+.btn-primary,
+input[type="submit"].btn-primary,
+button.btn-primary,
+#kc-login,
+.pf-c-button.pf-m-primary,
+[class*="pf-c-button"][class*="pf-m-primary"] {
+  background: var(--blue-600) !important;
+  border-color: var(--blue-600) !important;
+  color: #ffffff !important;
+  border-radius: 12px !important;
+  font-weight: 600 !important;
+  padding: 0.65rem 1.25rem !important;
+  transition: background 0.15s ease;
+}
+
+.btn-primary:hover,
+input[type="submit"].btn-primary:hover,
+button.btn-primary:hover,
+#kc-login:hover,
+.pf-c-button.pf-m-primary:hover,
+[class*="pf-c-button"][class*="pf-m-primary"]:hover {
+  background: var(--blue-500) !important;
+  border-color: var(--blue-500) !important;
+}
+
+a {
+  color: var(--blue-400) !important;
+}
+
+a:hover {
+  color: var(--blue-500) !important;
+}
+
+.alert-error,
+.pf-c-alert.pf-m-danger,
+[class*="pf-c-alert"][class*="pf-m-danger"] {
+  background: rgba(127, 29, 29, 0.35) !important;
+  border: 1px solid rgba(220, 38, 38, 0.5) !important;
+  color: var(--red-300) !important;
+  border-radius: 12px !important;
+}
+
+#kc-form-options,
+.subtitle,
+.instruction,
+.pf-c-login__main-footer-band {
+  color: var(--slate-400) !important;
+}

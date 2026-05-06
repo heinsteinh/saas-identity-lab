@@ -1,0 +1,16 @@
+{
+  "name": "saas-identity-lab",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "private": true,
+  "scripts": {
+    "dev:bff": "pnpm --filter bff dev",
+    "dev:web": "pnpm --filter web dev",
+    "dev:grpc": "pnpm --filter grpc-api dev"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.33.2"
+}
